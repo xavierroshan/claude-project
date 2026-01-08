@@ -1,0 +1,6 @@
+pyspark>=3.4.0
+delta-spark>=2.4.0
+azure-storage-blob>=12.19.0
+azure-identity>=1.15.0
+pyarrow>=14.0.0
+pandas>=2.0.0
